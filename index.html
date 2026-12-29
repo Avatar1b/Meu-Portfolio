@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="pt-MZ" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio pessoal de Abacar Alumasse Assane — Desenvolvimento Web e Design Gráfico.">
+  <title>Abacar Alumasse Assane — Desenvolvimento Web &amp; Design Gráfico</title>
+
+  <script>
+    <!-- Aplicação imediata do tema guardado para evitar cintilação no carregamento -->
+ 
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('abacar_theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+      } catch (e) {}
+    })();
+ 
+  </script>
+
+ <link rel="stylesheet" href="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\index.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Saltar para o conteúdo principal</a>
+
+  <!-- CABEÇALHO -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <!-- Espaço reservado exclusivamente para a imagem do logótipo-->
+      <a href="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\index.html" class="brand-logo-slot" aria-label="Página inicial">
+        <img
+          src="C:\Users\aabac\OneDrive\Documentos\pessoal\portfolio\img\Abacar Alumasse Assane IMG formal.png"
+          
+          style="border-radius:50px;"
+          width="50px"
+          height="50px">
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\index.html" class="nav-link is-active">Início</a></li>
+          <li><a href="index.html#perfil" class="nav-link">Perfil</a></li>
+          <li><a href="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\trabalhos.html" class="nav-link">Trabalhos</a></li>
+          <li><a href="index.html#contactos" class="nav-link">Contactos</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Alternar entre modo escuro e modo claro"
+          title="Alternar tema"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Móvel -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label="Navegação móvel">
+        <ul class="mobile-nav-list">
+          <li><a href="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\index.html" class="mobile-nav-link">Início</a></li>
+          <li><a href="index.html#perfil" class="mobile-nav-link">Perfil</a></li>
+          <li><a href="C:\Users\aabac\OneDrive\Documentos\pessoal\portfolio\trabalhos.html" class="mobile-nav-link">Trabalhos</a></li>
+          <li><a href="index.html#contactos" class="mobile-nav-link">Contactos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- 2. HERO SECTION -->
+    <section class="hero" id="inicio">
+      <!-- Substituir o atributo src pela fotografia oficial (ex.: assets/abacar-hero.jpg) -->
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="C:\Users\aabac\OneDrive\Documentos\pessoal\portfolio\img\IMG_20261208_145142_354.jpg"
+          alt=""
+          class="hero-bg-photo">
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-text-block">
+          <p class="hero-role reveal-hero">Desenvolvimento Web &nbsp;|&nbsp; Design Gráfico</p>
+          <h1 class="hero-title reveal-hero">ABACAR ALUMASSE ASSANE</h1>
+          <p class="hero-lead reveal-hero">
+           Trabalho com desenvolvimento web e design gráfico, áreas que me permitem aprender, criar e expressar ideias de diferentes formas. Procuro desenvolver as minhas competências através da prática e de cada novo desafio.
+            <br>
+            Estou aberto a novas oportunidades de trabalho, propostas de colaboração e projectos nas áreas de desenvolvimento web e design gráfico. Tenho interesse em conhecer novas ideias, compreender diferentes necessidades e contribuir com o meu trabalho.
+          </p>
+          <div class="hero-actions reveal-hero">
+            <a href="C:\Users\aabac\OneDrive\Documentos\pessoal\portfolio\trabalhos.html" target="_self" class="btn btn-primary">Ver trabalhos</a>
+            <a href="#perfil" class="btn btn-secondary" target="_self">Conhecer o meu perfil</a>
+              <a href="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\documentos\cv_abacaralmasse_IT.pdf" target="_blank" class="btn btn-secondary" download="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\documentos\cv_abacaralmasse_IT.pdf">Baixar CV</a>
+        
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PERFIL PROFISSIONAL -->
+    <section class="section" id="perfil">
+      <div class="container section-grid">
+        <div class="section-aside reveal">
+
+          <h2 class="section-heading">Perfil profissional</h2>
+        </div>
+
+        <div class="section-body reveal">
+          <p class="lead-paragraph">
+            O meu percurso tem sido marcado pela aprendizagem, pela criatividade e pelo interesse em explorar diferentes áreas, com destaque para o desenvolvimento web e o design gráfico.</p>
+          <div class="prose">
+            <p>
+             Ao longo do meu percurso, tenho procurado adquirir conhecimentos e ganhar experiência através de formações, projectos e iniciativas. Tive a oportunidade de participar no Acelerador Juvenil, implementado pela H2N em colaboração com a Rádio Wimbe, onde desenvolvi competências em informática básica, programação web, competências para a vida e participação comunitária. Também participei numa capacitação em Literacia Digital, promovida pela Vodacom, e numa formação em Gestão de Recursos Humanos. </p>
+            <p>
+             Mais recentemente, participei no #Descola Pemba, uma actividade de capacitação da Orange Corners Mozambique, realizada no espaço MozUp, onde tive contacto com ferramentas e conhecimentos para estruturar ideias, validar conceitos de negócio e desenvolver planos de implementação. Também tenho estado envolvido no SMSBiz, uma iniciativa que me proporciona novas experiências e oportunidades de aprendizagem no contexto profissional e empreendedor.
+              </p>
+
+               <p>
+           Para além das formações, tenho participado em iniciativas juvenis, actividades comunitárias e experiências de liderança e trabalho em equipa. Procuro aproveitar cada oportunidade para aprender, melhorar as minhas capacidades e contribuir de forma responsável nos projectos em que estou envolvido. </p>
+          
+           <p>
+          Vejo o meu percurso como um processo contínuo de aprendizagem e crescimento, no qual pretendo continuar a desenvolver as minhas competências, conhecer novas realidades e assumir desafios que contribuam para o meu futuro profissional.
+         </p>
+          <br>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ÁREAS DE ACTUAÇÃO -->
+    <section class="section section-tinted" id="areas">
+      <div class="container section-grid">
+        <div class="section-aside reveal">
+
+          <h2 class="section-heading">Áreas de actuação</h2>
+          <p class="section-note">O meu foco principal divide-se entre a construção técnica para a web e a comunicação visual.</p>
+        </div>
+
+        <div class="section-body">
+          <div class="pillars-grid">
+            <article class="pillar-item reveal">
+              <div class="pillar-header">
+
+                <h3 class="pillar-title">Desenvolvimento Web</h3>
+              </div>
+              <p class="pillar-desc">
+              Trabalho na estruturação de páginas web, criação de interfaces adaptáveis a diferentes dispositivos e implementação de funcionalidades com JavaScript. Procuro desenvolver páginas organizadas, funcionais e fáceis de utilizar, tendo em conta a experiência de quem as visita.
+             </p>
+              <a href="trabalhos.html#web" class="text-link">Explorar projectos web &rarr;</a>
+            </article>
+
+            <article class="pillar-item reveal">
+              <div class="pillar-header">
+
+                <h3 class="pillar-title">Design Gráfico</h3>
+              </div>
+              <p class="pillar-desc">
+               Crio e edito materiais gráficos para comunicação digital e impressa, como cartazes, flyers, publicações para redes sociais e outros conteúdos visuais. Procuro dar a cada trabalho uma apresentação cuidada, com atenção às cores, à composição e à clareza da mensagem.
+              </p>
+              <a href="trabalhos.html#design" class="text-link">Ver galeria de design &rarr;</a>
+
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. COMPETÊNCIAS TÉCNICAS -->
+    <section class="section" id="competencias">
+      <div class="container section-grid">
+        <div class="section-aside reveal">
+
+          <h2 class="section-heading">Competências técnicas</h2>
+          <p class="section-note">Apresento algumas das ferramentas e tecnologias com que trabalho, os conhecimentos que já coloquei em prática e as áreas em que continuo a aprofundar a minha aprendizagem.</p>
+        </div>
+
+        <div class="section-body">
+          <!-- Subsecção Web -->
+          <div class="competency-group reveal">
+            <h3 class="group-subtitle">Desenvolvimento Web</h3>
+            <div class="spec-list">
+              <div class="spec-row">
+                <div class="spec-name">
+                  <strong>HTML5</strong>
+                  
+                </div>
+                <p class="spec-detail">Estruturação semântica de páginas web e organização clara de conteúdos.</p>
+              </div>
+
+              <div class="spec-row">
+                <div class="spec-name">
+                  <strong>CSS3</strong>
+               
+                </div>
+                <p class="spec-detail">Estilização, composição de layouts, organização visual e desenvolvimento de interfaces responsivas.</p>
+              </div>
+
+              <div class="spec-row">
+                <div class="spec-name">
+                  <strong>JavaScript</strong>
+                  
+                </div>
+                <p class="spec-detail">Fundamentos da programação, manipulação do DOM, gestão de eventos e desenvolvimento de funcionalidades interactivas.</p>
+              </div>
+
+              <div class="spec-row">
+                <div class="spec-name">
+                  <strong>APIs</strong>
+                  
+                </div>
+                <p class="spec-detail">Conhecimentos sobre comunicação e integração entre aplicações e serviços (Cominição entre frontEnd e backEnd).</p>
+              </div>
+
+              <div class="spec-row">
+                <div class="spec-name">
+                  <strong>Bases de dados</strong>
+                 
+                </div>
+                <p class="spec-detail">Armazenamento e organização de dados.</p>
+              </div>
+            </div>
+
+            <div class="sub-knowledge reveal">
+              <span class="sub-knowledge-label">Outros conhecimentos de base:</span>
+              <ul class="inline-tags" aria-label="Outros conhecimentos em desenvolvimento web">
+                <li>Frontend</li>
+                <li>backend</li>
+                <li>Arquitectura cliente-servidor</li>
+                <li>Funcionamento de aplicações web</li>
+                <li>Integração de funcionalidades</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Subsecção Design Gráfico -->
+          <div class="competency-group reveal">
+            <h3 class="group-subtitle">Design Gráfico</h3>
+            <div class="spec-list">
+              <div class="spec-row">
+                <div class="spec-name">
+                  <strong>Canva</strong>
+               </div>
+             </div>
+
+              <div class="spec-row">
+                <div class="spec-name">
+                  <strong>Adobe Illustrator</strong>
+               </div>
+            </div>
+
+              <div class="spec-row">
+                <div class="spec-name">
+                  <strong>kobo Toolbox</strong>
+              </div>
+        </div>
+         <div class="spec-row">
+                <div class="spec-name">
+                  <strong>Google forms</strong>
+              </div>
+        </div>
+
+              <div class="spec-row">
+                <div class="spec-name">
+                  <strong>Adobe Photoshop</strong>
+
+                </div>
+        </div>
+            </div>
+          </div>
+
+          <!-- Competências Transversais (apresentação discreta) -->
+          <div class="soft-skills-block reveal">
+            <h3 class="soft-skills-title">Competências transversais</h3>
+            <ul class="soft-skills-list">
+              <li>Liderança</li>
+              <li>Comunicação</li>
+              <li>Trabalho em equipa</li>
+              <li>Criatividade</li>
+              <li>Resolução de problemas</li>
+              <li>Organização</li>
+              <li>Responsabilidade</li>
+              <li>Aprendizagem contínua</li>
+              <li>Participação comunitária</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FORMAÇÃO E CAPACITAÇÕES -->
+    <section class="section section-tinted" id="formacao">
+      <div class="container section-grid">
+        <div class="section-aside reveal">
+
+          <h2 class="section-heading">Formação e capacitações</h2>
+        </div>
+
+        <div class="section-body">
+          <div class="timeline-list">
+            <article class="timeline-item reveal">
+              
+              <div class="timeline-meta">
+                <span class="mono-tag">Pemba - 5 meses + 1 mês de bootcamp</span>
+              </div>
+             <h3 class="timeline-title">Acelerador Juvenil — h2n / Rádio Wimbe</h3>
+             <div class="rowImg" style="display:flex; flex-wrap: wrap;">
+                 <img
+              src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\IMG_7732.jpg"
+              alt="foto de graduacao 1" width="30%" height="10%"
+              loading="lazy"
+            >
+            <img
+              src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\IMG_7540 - Copy - Copy - Copy.jpg"
+              alt="foto de graduacao 2" width="30%" height="10%"
+              loading="lazy"
+            >
+            <img
+              src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\IMG_7582 - Copy - Copy - Copy.jpg"
+              alt="Trabalho visual de design gráfico 1" width="30%" height="10%"
+              loading="lazy"
+            >
+                 <img
+              src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\IMG_20261031_081928_359.jpg" 
+              alt="foto de graduacao 2" width="10%" height="2%"
+              loading="lazy"
+            >
+
+            <img
+              src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\IMG-20261031-WA0003.jpg" 
+              alt="foto de graduacao 2" width="10%" height="2%"
+              loading="lazy"
+            >
+
+            <img
+              src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\IMG_20261031_082007_442.jpg"
+              alt="foto de graduacao 2" width="10%" height="2%"
+              loading="lazy"
+            >
+             </div>
+              <p class="timeline-desc">
+                Programa implementado pela <strong>h2n</strong> no âmbito do projecto <strong>CRP IV</strong>, com financiamento da <strong>Embaixada do Reino da Noruega</strong>, realizado em Pemba com envolvimento da <strong>Rádio Wimbe</strong>. A iniciativa tem como propósito capacitar jovens através do reforço de competências práticas e do incentivo à participação activa na comunidade.
+              </p>
+              <ul class="bullet-points">
+                <li>Competências para a vida e participação comunitária</li>
+                <li>Informática básica</li>
+                <li>Programação web e desenvolvimento de soluções digitais</li>
+              </ul>
+              
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span class="mono-tag">Certificação</span>
+              </div>
+            
+              <h3 class="timeline-title">Literacia Digital — Vodacom e Machel Fidus</h3>
+                <div class="rowImg" style="display:flex; flex-wrap: wrap;">
+                  <img
+                                src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\1772780367162.jpg"
+                                alt="Trabalho visual de design gráfico 1" width="30%" height="10%"
+                                loading="lazy"
+                              >
+                               <img
+                                src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\1772780376133.jpg"
+                                alt="Trabalho visual de design gráfico 1" width="30%" height="10%"
+                                loading="lazy"
+                              >
+                               <img
+                                src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\1772780387333.jpg"
+                                alt="Trabalho visual de design gráfico 1" width="30%" height="10%"
+                                loading="lazy"
+                              >
+                </div>
+              <p class="timeline-desc">
+                Formação em Literacia Digital, promovida pela <strong>Vodacom em parceria com Machel Fidus</strong>, na qual tive a oportunidade de desenvolver conhecimentos sobre ferramentas digitais e a sua utilização. Durante a formação, trabalhei com ferramentas como Canva e Gamma, tive contacto com noções básicas de bases de dados e aprofundei conhecimentos na utilização do Microsoft Office. </p>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span class="mono-tag">Formação concluída</span>
+              </div>
+              <h3 class="timeline-title">Gestão de Recursos Humanos</h3>
+              <p class="timeline-desc">
+                Concluí uma formação em Gestão de Recursos Humanos no <strong>Centro de Formação Profissional Nova Visão</strong>, onde tive contacto com conteúdos relacionados com recrutamento e selecção de pessoal, administração de recursos humanos, formação e desenvolvimento dos trabalhadores, avaliação de desempenho, comunicação e relações interpessoais, higiene e segurança no trabalho.
+              </p>
+              <dl class="placeholder-details">
+                <div>
+                  <dt>Instituição:</dt>
+                  <dd>Centro de formacao Profissional nova visao</dd>
+                </div>
+                <div>
+                  <dt>Data de conclusão:</dt>
+                  <dd>2024</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. EXPERIÊNCIAS E PARTICIPAÇÃO EM INICIATIVAS -->
+    <section class="section" id="experiencias">
+      <div class="container section-grid">
+        <div class="section-aside reveal">
+
+          <h2 class="section-heading">Experiências e iniciativas</h2>
+        </div>
+
+        <div class="section-body">
+          <div class="timeline-list">
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span class="mono-tag">Pemba - 1.º Lugar</span>
+              </div>
+              <h3 class="timeline-title">Accelerator Challenge — Equipa Vencedora</h3>
+
+                <div class="rowImg" style="display:flex; flex-wrap: wrap;">
+                  <img
+                                src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\accelerator1.jpg"
+                                alt="Trabalho visual de design gráfico 1" width="30%" height="10%"
+                                loading="lazy"
+                              >
+                               <img
+                                src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\accelerator2.jpg"
+                                alt="Trabalho visual de design gráfico 1" width="30%" height="10%"
+                                loading="lazy"
+                              >
+                              <img
+                                src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\accelerator3.jpg"
+                                alt="Trabalho visual de design gráfico 1" width="30%" height="10%"
+                                loading="lazy"
+                              >
+                               <img
+                                src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\accelerator4.jpg"
+                                alt="Trabalho visual de design gráfico 1" width="30%" height="10%"
+                                loading="lazy"
+                              >
+                </div>
+
+
+              <p class="timeline-desc">
+              O Accelerator Challenge foi uma actividade integrada no programa Acelerador Juvenil, na qual participei com a minha equipa num desafio de identificação de problemas enfrentados por pessoas deslocadas e desenvolvimento de soluções tecnológicas num período limitado. Tive a responsabilidade de liderar a equipa, organizar o trabalho e contribuir para o desenvolvimento da solução. No final, conquistámos o primeiro lugar na edição realizada em Pemba.
+              </p>
+              <ul class="inline-tags inline-tags-subtle" aria-label="Competências aplicadas no Accelerator Challenge">
+                <li>Liderança</li>
+                <li>Trabalho em equipa</li>
+                <li>Criatividade</li>
+                <li>Pensamento crítico</li>
+                <li>Identificação de problemas</li>
+                <li>Soluções digitais</li>
+                <li>Trabalho sob pressão</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span class="mono-tag">Participação comunitária</span>
+              </div>
+              <h3 class="timeline-title">Associação Kutenga</h3>
+              <div class="rowImg" style="display:flex; flex-wrap: wrap;">
+                  <img
+                                src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\Screenshot_20260326-053201.png"
+                                alt="Trabalho visual de design gráfico 1" width="30%" height="10%"
+                                loading="lazy"
+                              >
+                               <img
+                                src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\Screenshot_20260326-054727.png"
+                                alt="Trabalho visual de design gráfico 1" width="30%" height="10%"
+                                loading="lazy"
+                              >
+                </div>
+              <p class="timeline-desc">
+                Participação activa em iniciativas de sensibilização comunitária, contribuindo através da comunicação próxima e do contacto directo com jovens e adolescentes.
+              </p>
+              <ul class="bullet-points">
+                <li>Sensibilização sobre saúde sexual e reprodutiva</li>
+                <li>Sensibilização sobre violência baseada no género</li>
+                <li>Mentoria de jovens e adolescentes</li>
+                <li>Actividades de educação e consciencialização comunitária</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span class="mono-tag">Estágio · Gestao de RH</span>
+              </div>
+              <h3 class="timeline-title">Hotel Apartamento Chiure - Vicente</h3>
+               <div class="rowImg" style="display:flex; flex-wrap: wrap;">
+                  <img
+                                src="C:\Users\aabac\OneDrive\Documentos\Pessoal\Portfolio\img\IMG_20260306_172659_716.jpg"
+                                alt="Trabalho visual de design gráfico 1" width="30%" height="10%"
+                                loading="lazy"
+                              >
+                               <img
+                                src="C:\Users\aabac\OneDrive\Pictures\fotos cell\IMG_20260318_141736_099.jpg"
+                                alt="Trabalho visual de design gráfico 1" width="30%" height="10%"
+                                loading="lazy"
+                              >
+                                <img
+                                src="C:\Users\aabac\OneDrive\Pictures\fotos cell\IMG_20260303_144506_891.jpg"
+                                alt="Trabalho visual de design gráfico 1" width="30%" height="10%"
+                                loading="lazy"
+                              >
+                </div>
+              <p class="timeline-desc">
+                Experiência de estágio profissional no Hotel Apartamento, onde esenvolvi habilidades de comunicacao e atendimento ao cliente.
+              </p>
+              <dl class="placeholder-details">
+                <div>
+                  <dt>Instituição:</dt>
+                  <dd>Hotel Apartamento chiure- Vicente</dd>
+                </div>
+                <div>
+                  <dt>Área / Função:</dt>
+                  <dd>Recepcionista</dd>
+                </div>
+                <div>
+                  <dt>Período:</dt>
+                  <dd>3 meses</dd>
+                </div>
+                <div>
+                  <dt>Actividades principais:</dt>
+                  <dd>Recepcao e atendimento aos clientes, orientacao e guia, recepcao e encaminhamento de pedidos.</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACTOS -->
+    <section class="section section-tinted" id="contactos">
+      <div class="container section-grid">
+        <div class="section-aside reveal">
+
+          <h2 class="section-heading">Contactos</h2>
+          <p class="section-note">Disponível para oportunidades profissionais, projectos de desenvolvimento web, design gráfico e colaborações.</p>
+        </div>
+
+        <div class="section-body">
+          <div class="contacts-grid reveal">
+            <!-- Substituir o href="tel:+258..." e o texto pelo número real quando disponível -->
+            <a href="tel:844689423" target="_blank" class="contact-item" aria-label="Ligar para contacto Vodacom">
+              <span class="contact-label">Telefone-Vodacom</span>
+            </a>
+
+            <!-- Substituir o href="tel:+258..." e o texto pelo número real quando disponível -->
+            <a href="tel:862632629" target="_blank" class="contact-item" aria-label="Ligar para contacto Movitel">
+              <span class="contact-label">Telefone-Movitel</span>
+              
+            </a>
+
+            <!-- -->
+            <a href="mailto:aabacaralmasse@gmail.com" target="_blank" class="contact-item" aria-label="Enviar correio electrónico">
+              <span class="contact-label">Correio electrónico(Email)</span>
+              
+            </a>
+
+            <!--  perfil LinkedIn -->
+            <a href="https://mz.linkedin.com/in/abacar-almasse-assane-03b203335" target="_blank" class="contact-item" aria-label="Perfil LinkedIn">
+              <span class="contact-label">LinkedIn</span>
+              
+            </a>
+
+           
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. RODAPÉ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-identity">
+          <p class="footer-name">Abacar Alumasse Assane</p>
+          <p class="footer-tagline">Desenvolvimento Web | Design Gráfico</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+            <a href="index.html#inicio" target="_self">Início</a>
+          <a href="index.html#perfil" target="_self">Perfil</a>
+          <a href="trabalhos.html" target="_self">Trabalhos</a>
+          <a href="index.html#contactos" target="_self">Contactos</a>
+       </nav>
+
+        <div class="footer-links">
+          <a href="mailto:aabacaralmasse@gmail.com" target="_blank">E-mail <br>aabacaralmasse@gmail.com</a>
+          <a href="tel:844689423" target="_blank">Vodacom<br>258+ 844689423</a>
+          <a href="tel:862632629" target="_blank">Movitel<br>258+ 862632629</a>
+          <a href="https://mz.linkedin.com/in/abacar-almasse-assane-03b203335" target="_blank">LinkedIn<br>Acessar</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> Abacar Alumasse Assane.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js">
+    <!-- Aplicação imediata do tema guardado para evitar cintilação no carregamento -->
+  
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('abacar_theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+      } catch (e) {}
+    })();
+ 
+  </script>
+</body>
+</html>
